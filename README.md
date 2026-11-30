@@ -40,6 +40,17 @@ has been completed.
 
 Further testing and optimization are planned.
 
+### Experimental Documentation – Test 001
+
+- [Complete experimental documentation](Tests/Test-001/README.md)
+- [Technical report (PDF)](Tests/Test-001/Test-report.pdf)
+- [Temperature measurements (CSV)](Tests/Test-001/Measurements.csv)
+
+### Temperature Charts
+
+![Water temperature](Tests/Test-001/Temperature-chart.png)
+
+![Boiler temperature](Tests/Test-001/Boiler-temperature-chart.png)
 
 ### Project Mission
 
