@@ -17,6 +17,30 @@ Gas flow through the extended channels has been tested by the project author, wi
 
 Quantitative efficiency and safety validation have not yet been documented.
 
+### First Experimental Heating Test – November 29, 2026
+
+The first practical heating test of the STIRB Rocket Boiler
+has been completed.
+
+| Parameter | Result |
+|---|---|
+| Water volume | 263 L |
+| Initial water temperature | 13°C |
+| Final water temperature | 50°C |
+| Ambient temperature | 0°C |
+| Fuel consumption | 9.5 kg of beech wood |
+| Test duration | 160 minutes |
+| Stored thermal energy | Approx. 11.3 kWh |
+| Average net heating power | Approx. 4.2 kW |
+| Thermal insulation | None |
+
+### Experimental Test Video
+
+[![STIRB Heating Test](https://img.youtube.com/vi/h9uEH_4qo1k/0.jpg)](https://www.youtube.com/watch?v=h9uEH_4qo1k)
+
+Further testing and optimization are planned.
+
+
 ### Project Mission
 
 The goal is to share engineering knowledge openly, allowing engineers, researchers, students and enthusiasts worldwide to study, test and improve the STIRB concept.
