@@ -1,0 +1,18 @@
+time_local,water_supply_C,water_return_C,tank_surface_C,boiler_top_C,boiler_middle_C,boiler_bottom_C,exhaust_C,ambient_C,quality_note
+14:40,18,13,,206,105,53,,1,
+14:50,22,16,11,160,83,52,41,2,
+15:00,24,20,13.7,144,91,51,50,2,
+15:10,24,23,16,,111,56,45,1,
+15:20,25,22,16.9,135,71,39,39,0,
+15:30,29,26,17.8?,150,111,41,38,0,Tank surface uncertain
+15:40,32,30,19.5,160,97,53,48,0,
+15:50,35,32,25,173,110,48,49,0,
+16:00,40,35,23.8?,191,106,53,65,1,Tank surface uncertain
+16:10,40,29,23.5,102,76,43,48,1,Return reading requires verification
+16:20,44,30,27.5,150,114,,61,0,Return reading requires verification
+16:30,47,45,34,197,111,61,61,0,
+16:40,47,46,33,128,98,53,67,0,
+16:50,50,49,34,190,107,58,64,0,
+17:00,50,50,34.4,151,80,61,60?,0,Exhaust uncertain
+17:10,50,50,35.5,106,57,45,64,0,
+17:20,50,50,,,,,,,Reported final water readings; not a contemporaneous log entry
