@@ -138,3 +138,10 @@ The published concept is experimental and is not a certified or validated constr
 Part of **STIRB Innovations**.
 
 *Open Engineering. Shared Knowledge. Continuous Improvement.*
+
+## Experimental Testing
+
+| Test | Date | Water | Temperature | Fuel | Stored Energy |
+|---|---|---:|---|---:|---:|
+| Test 001 | 2026-11-29 | 263 L | 13–50°C | 9.5 kg | 11.32 kWh |
+| [Test 002](tests/Test-002.md) | 2026-12-05 | 263 L | 14–75.5°C | 10.5 kg | 18.81 kWh |
